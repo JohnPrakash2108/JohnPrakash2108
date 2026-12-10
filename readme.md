@@ -1,11 +1,15 @@
 <h1 align="center">John Prakash Balireddy</h1>
 <p align="center">Full Stack AI Engineer · Remote, India</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+AI+features+for+banks;Answers+you+can+trust%2C+with+sources;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+Next.js" alt="Typing SVG" />
+</p>
+
 ---
 
 ### Hi there
 
-I'm a full stack engineer building AI features for **CoComply**, a platform that helps companies manage governance and compliance.
+I'm a full stack engineer building AI features for **CoComply**, a platform that helps banks manage governance and compliance.
 
 Most of my time goes into the AI assistant inside the product. People ask it questions about their own data, like *"Which controls failed this month?"* or *"What does our access policy say about passwords?"*, and it finds the answer and shows exactly where it came from. It can also suggest changes, but a person always reviews them before anything is saved.
 
@@ -16,7 +20,7 @@ I started out in frontend and mobile development and moved into backend and AI w
 ### What I've been working on
 
 - **The assistant's brain:** how it searches, reads records and documents, and backs up every answer with sources
-- **Keeping it safe:** each customer only ever sees their own data, and everything the assistant does is logged
+- **Keeping it safe:** each bank only ever sees its own data, and everything the assistant does is logged
 - **Testing AI:** test suites that check the assistant's answers before every release
 - **Full stack features:** Python and Django APIs, database design and migrations, and the Next.js screens on top
 - **Working with clients:** setting things up, moving their data in, and helping their teams get started
