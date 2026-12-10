@@ -1,16 +1,17 @@
 <h1 align="center">Hi, I'm John Prakash Balireddy 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Engineer;Building+AI+agents+people+can+trust;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+Next.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;Building+AI+agents+people+can+trust;Python+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+Next.js" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🛠️ Backend & AI Engineer at **CoComply**, a governance and compliance platform
-- 🤖 I build its AI assistant: one agent that answers questions in chat, runs scheduled routines and works inside automated workflows
+- 🛠️ Full Stack AI Engineer with **CoComply**, a governance and compliance platform (remote, India)
+- 🤖 I build AI features end to end: backend services, APIs and data models through to the Next.js app
 - 🔐 I care about AI you can trust: every answer cites its sources, every action is audited, and nothing changes without a person's yes
+- 🚢 From build to client delivery: releases, deployments, integrations, data migration and handover
 - 🎓 B.Tech CSE, SRKR Engineering College
 
 ---
@@ -20,10 +21,12 @@
 | Area | What I build |
 |--|--|
 | 🤖 AI agent | A tool-using agent over the platform's data: search, a query language, records and documents, with every answer cited |
+| 🧩 Full stack features | Backend services, APIs, data models and migrations, wired through to the Next.js frontend |
 | 🔐 Security | Short-lived tokens for each run, strict tenant isolation, prompt-injection screening and an audit trail for every run |
 | ✍️ Human in the loop | The agent proposes changes and a person reviews and accepts them |
-| 🧪 Evals | Golden test suites, scripted and live, that grade the agent case by case |
+| 🧪 Quality | Tested, documented code, golden eval suites for the agent, code reviews |
 | 🧱 Sandboxing | Isolated pages for AI-generated content, tested in Chromium, Firefox and WebKit |
+| 🚀 Client delivery | Solution scoping, integrations, data migration, user training and post-delivery support |
 
 ---
 
